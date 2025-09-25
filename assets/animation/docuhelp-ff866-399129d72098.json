@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "docuhelp-ff866",
+  "private_key_id": "399129d72098a9517d286f29005cf38542e465cb",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC5UhBvRVsyyqT2\no96g3aedmPmZIkDI0q5wakBrR16pHIg08yA/njF6Uk41+3WuLudiMoL3t9cpUOjp\nhJ2OWmxInQwESRhZudklQJcI7qkEdsvwEPq9m+y321TBY3qGK7vGUje1/7MSYH2b\nBe73HK/S75+Q3zHLmBG/xI+42GO+6ZBN3dtblEU3lS8+76UObVg2P0MpL8AIJo9A\n+LYqtw6u7MS76MmJUNntF5ETgPoRh2lNn/HkOwTVCZQtqJJz2yiS/kA0o8YLSoBI\nTzlTbBFG3pR62MkVi0sj3DkzLGER9T+ZklZ9Mv64YQeWLFUo5o0zMU0JAYkV4gmE\ntjuIa+VzAgMBAAECggEAEuBgiyz53qEUj4jeju00+xEPb4E1Lx+CpDG2cRb6dehR\nmW8gXEqNSKPkkowUDxN4/yAdBgWEVZGHv+2BrPPZ7sWMaU1WvSD4lNpQ6BiDP9Cn\n8kKQf8rHoGynY/FxlAQVYtySDyhGAbuxX56JmkMiR66fxr5tUIsjV7C6YP4tns73\n5hP6YPM4lFUSRZBgKXq3dEN6Jxz1dJjRKTScYYQt1zxj2GfAEetaDLz4YKu+92A3\ns+tgLlguvx2JAwyJJPvvG8s7Q6IgrC/1/KSySwTvYDNe6a5fuRzE1+nyTeYD7eKX\noZPsB2Hj9pRl0BzGMbv6ieuh2/TA0baiBP8BGGnxPQKBgQD3rzi1UWkLB0U2mUSY\nsCyWxqecIa666oEkR+JtkSFPr0BUTfuQW6cIArEfGrBy5xD/Iu0FCLyfyimqQYXM\nIc67DiGADaRYj2BaEXvfB9UlfqdeCV/UwL5noj1qgWiXBcWO3SVRvLK84AhKPMNW\nafw6JvUEXGoh92RS27P7u2fq7wKBgQC/ites4NMZiEeWhorJuQyfWCAVOOS5qWFR\nqWMTFCpzVstJuUd1vpGaiTQRsN3jLhlC8xIHAMslqLWIdGhoziS81eZ4SohNqUu4\n24JXreOQ3sFrNbG7640ihrWsoIikaWSmZPfvNQwaexY1OnppvVsFrqNCiPEIkgn8\nZKtsU8+9vQKBgCAErrgBxip+zhu4xH1YiOsU0yYD1KqlFfyyrjqrwDqk1RQQ4KxQ\nrM8EShFTSewQosnYofs8neWqJKi1v64b0LWtpfb/zHcGUdZS3EiAorUuIkStwY2n\nPPX4qyfRgsvDGz7Up7ZhRlnUPD4cjMPm/4wk7RebOr0ZVgbAEAxCtbRRAoGBALaT\nXLOf9fh/a2Vyx3Yy2nJEqQgxm+vRJT+WyyZTcYdRcyLJ5fC4/sckAyrdwRMcTN4B\nHezo97rkzmzMMP29iU0qQq3ktXn5ZoFFUz/KM4FSo2FS5CCxDW2cpC1xM+4ru9HT\nqnUrxmazbt676BVEdi+7YEk6iS5XLgeT2ca/OOStAoGAbEwXM6Oi7X1zH+58S0VM\nn4FimVrE+bMr9szJ0l+xLl6UYBjBpALVdyr3XxjVimqEb74vvSEJ6hfDFWkfpONR\no43odz5AwlZVhMVXNzFhKq/74AWi3YdR7ztI4//K7YmcrS40b/qnuVxRbMokEfjn\nNGi4WX+Wo8uGoJrHH5xqt60=\n-----END PRIVATE KEY-----\n",
+  "client_email": "doc-ai-service@docuhelp-ff866.iam.gserviceaccount.com",
+  "client_id": "118445018770921890819",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/doc-ai-service%40docuhelp-ff866.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
